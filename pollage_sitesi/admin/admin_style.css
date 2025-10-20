@@ -1,0 +1,287 @@
+/* Admin Paneli Genel Stilleri */
+body {
+    background-color: #f4f7f6; /* Admin paneli için farklı bir arka plan rengi */
+}
+
+.admin-wrapper {
+    display: flex;
+}
+
+/* Yan Menü (Sidebar) Stilleri */
+.admin-sidebar {
+    width: 250px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 1.5rem;
+}
+
+.admin-sidebar h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.admin-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.admin-sidebar ul li a {
+    display: block;
+    padding: 1rem;
+    color: #e5e5e5;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+    transition: background-color 0.3s ease;
+}
+
+.admin-sidebar ul li a:hover,
+.admin-sidebar ul li.active a {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Ana İçerik Alanı Stilleri */
+.admin-content {
+    flex-grow: 1;
+    padding: 2rem;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.admin-header h2 {
+    margin: 0;
+}
+
+/* İstatistik Kartları */
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    text-align: center;
+}
+
+.stat-card h4 {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #777;
+}
+
+.stat-card p {
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-family: 'Anton', sans-serif;
+}
+/* admin/admin_style.css dosyasının sonuna eklenecek */
+
+/* Tablo Stilleri */
+.admin-table-container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+table th {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+table td .btn-small {
+    padding: 0.4rem 1rem;
+    font-size: 0.8rem;
+}
+
+/* Durum Etiketleri */
+[class^="status-"] {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #fff;
+    text-transform: capitalize;
+}
+.status-paid { background-color: #2ecc71; } /* Yeşil */
+.status-pending { background-color: #f39c12; } /* Turuncu */
+.status-shipped { background-color: #3498db; } /* Mavi */
+.status-cancelled { background-color: #e74c3c; } /* Kırmızı */
+/* admin/admin_style.css dosyasının sonuna eklenecek */
+
+/* Sipariş Detay Sayfası Stilleri */
+.order-details-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Bilgi kutusu daha dar, ürün listesi daha geniş */
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.order-summary-box {
+    background-color: #ffffff;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.order-summary-box h4 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.order-summary-box p {
+    margin-bottom: 0.8rem;
+    line-height: 1.6;
+}
+
+/* Mobil cihazlar için düzenleme */
+@media (max-width: 992px) {
+    .order-details-container {
+        grid-template-columns: 1fr; /* Mobilde kutular alt alta gelsin */
+    }
+}
+/* admin/admin_style.css dosyasının sonuna eklenecek */
+
+/* Yönetim Tabloları için Genel Stiller */
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.table-header h3 {
+    margin: 0;
+}
+
+.product-thumbnail {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+}
+
+td.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-edit {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+    color: #fff;
+}
+/* admin/admin_style.css dosyasının sonuna eklenecek */
+
+/* Admin Form Stilleri */
+.admin-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.admin-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.admin-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="number"],
+.admin-form textarea,
+.admin-form select,
+.admin-form input[type="file"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.admin-form textarea {
+    resize: vertical; /* Sadece dikeyde boyutlandırmaya izin ver */
+}
+/* admin/admin_style.css dosyasının sonuna eklenecek */
+
+/* Sipariş Durumu Güncelleme Formu Stilleri */
+.status-form {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.status-select {
+    padding: 0.4rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+.btn-update-status {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    border: 1px solid #3498db;
+    background-color: #3498db;
+    color: #fff;
+    cursor: pointer;
+}
+/* admin/admin_style.css dosyasının sonuna eklenecek */
+
+/* Beden ve Stok Formu Stilleri */
+.form-group-fieldset {
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+}
+
+.form-group-fieldset legend {
+    font-weight: bold;
+    padding: 0 0.5rem;
+    margin-left: 1rem;
+}
+
+.size-stock-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+}
